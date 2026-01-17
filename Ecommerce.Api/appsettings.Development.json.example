@@ -1,0 +1,35 @@
+{
+  "Serilog": {
+    "MinimumLevel": {
+      "Default": "Debug",
+      "Override": {
+        "Microsoft.AspNetCore": "Information",
+        "System": "Information"
+      }
+    }
+  },
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=ecommerce;Username=postgres;Password=yourpassword",
+    "HangfireConnection": "Host=localhost;Port=5432;Database=ecommerce_jobs;Username=postgres;Password=yourpassword",
+    "Redis": "localhost:6379"
+  },
+  "Jwt": {
+    "Secret": "your-super-secret-jwt-key-here",
+    "Issuer": "Ecommerce.Api",
+    "Audience": "Ecommerce.Client",
+    "ExpiryMinutes": 60
+  },
+  "PaymentGateway": {
+    "BaseUrl": "https://api.payment-gateway.example.com",
+    "ApiKey": "your-api-key",
+    "SecretKey": "your-secret-key"
+  },
+  "Email": {
+    "SmtpServer": "smtp.example.com",
+    "Port": 587,
+    "Username": "noreply@example.com",
+    "Password": "your-email-password",
+    "FromAddress": "noreply@example.com",
+    "FromName": "Ecommerce Store"
+  }
+}

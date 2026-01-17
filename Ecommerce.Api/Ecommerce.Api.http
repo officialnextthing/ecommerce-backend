@@ -1,0 +1,30 @@
+@Ecommerce.Api_HostAddress = http://localhost:5088
+
+### Get Swagger
+GET {{Ecommerce.Api_HostAddress}}/swagger/index.html
+
+### Health Check (placeholder)
+GET {{Ecommerce.Api_HostAddress}}/api/health
+
+### Products endpoints (placeholder)
+# GET {{Ecommerce.Api_HostAddress}}/api/products
+# GET {{Ecommerce.Api_HostAddress}}/api/products/{id}
+# POST {{Ecommerce.Api_HostAddress}}/api/products
+# PUT {{Ecommerce.Api_HostAddress}}/api/products/{id}
+# DELETE {{Ecommerce.Api_HostAddress}}/api/products/{id}
+
+### Orders endpoints (placeholder)
+# GET {{Ecommerce.Api_HostAddress}}/api/orders
+# GET {{Ecommerce.Api_HostAddress}}/api/orders/{id}
+# POST {{Ecommerce.Api_HostAddress}}/api/orders
+
+### Cart endpoints (placeholder)
+# GET {{Ecommerce.Api_HostAddress}}/api/cart
+# POST {{Ecommerce.Api_HostAddress}}/api/cart/items
+# PUT {{Ecommerce.Api_HostAddress}}/api/cart/items/{id}
+# DELETE {{Ecommerce.Api_HostAddress}}/api/cart/items/{id}
+
+### Authentication endpoints (placeholder)
+# POST {{Ecommerce.Api_HostAddress}}/api/auth/register
+# POST {{Ecommerce.Api_HostAddress}}/api/auth/login
+# POST {{Ecommerce.Api_HostAddress}}/api/auth/refresh-token
